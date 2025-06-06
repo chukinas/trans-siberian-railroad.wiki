@@ -1,4 +1,4 @@
-I spent several months last year developing a browser-based implementation of the game Trans-Siberian Railroad. Unfortunately, I was forced to put it aside in order to focus my energies on my job search. But even in its incomplete state, I think it does a good job of highlighting my developer skills and approach.
+I spent several months at the end of 2024 developing a browser-based implementation of the game Trans-Siberian Railroad. Unfortunately, I was forced to put it aside in order to focus my energies on my job search. But even in its incomplete state, I think it does a good job of highlighting my developer skills and approach.
 
 ![image-20250605134304420](/home/jc/.config/Typora/typora-user-images/image-20250605134304420.png)
 
