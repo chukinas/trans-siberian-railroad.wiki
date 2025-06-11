@@ -7,6 +7,8 @@ I spent several months at the end of 2024 developing a browser-based implementat
 * Frontend demo: [chukinas.com/](https://www.chukinas.com/)
 * Code: [github.com/chukinas/trans-siberian-railroad](https://github.com/chukinas/trans-siberian-railroad)
 
+![image](https://github.com/user-attachments/assets/91e0382c-8a15-4352-8820-a0da942c4e5b)
+
 ## Background
 
 First, let's give credit where credit is due. The original [Trans-Siberian Railroad](https://boardgamegeek.com/boardgame/180205/trans-siberian-railroad) is a board game designed by Tom Russell and published by Rio Grande Games. I own my own copy and highly recommend it as a middle-weight game.
